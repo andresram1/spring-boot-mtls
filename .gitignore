@@ -19,6 +19,10 @@ target/
 *.iml
 *.ipr
 
+# Certificates directory: ignore contents but allow optional placeholder
+certs/*
+!certs/.gitkeep
+
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
